@@ -33,7 +33,7 @@ public class Alumnos {
     }
 
     /**
-     *
+     * Quita a un alumno random del array
      * @return
      */
     public boolean darBajaAlumnoRandom(){
