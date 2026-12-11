@@ -5,7 +5,7 @@ public class Alumno {
     private String nombre;
     private String apellidos;
     private String nif;
-    public static final String [] listaNombresAlumnos = {"David", "Ashley", "Deyvid", "Miguel", "Ainoa", "Sebastián", "Daniel Perez", "Julián"};
+    public static final String [] listaNombresAlumnos = {"David", "Ashley", "Deyvid", "Miguel", "Ainoa", "Sebastián", "Daniel Perez", "Julián", "Gabriel", "Hugo Coloma", "Juanjo", "Ivana", "Ayala", "Daniel Calvo", "Bruno", "Mohamed", "Daniel Sandoval", "Alex", "Cristian", "Hugo Parrón", "Iván", "Raúl", "Pablo", "Luis"};
     //constructores
 
     public Alumno(String nombre, String apellidos, String nif){
