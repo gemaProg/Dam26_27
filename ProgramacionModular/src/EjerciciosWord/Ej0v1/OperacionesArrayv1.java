@@ -4,6 +4,7 @@ import java.util.Arrays;
 import java.util.Random;
 
 public class OperacionesArrayv1 {
+    //atributos
     private int[] lista;
     //constructores
     public OperacionesArrayv1(){
