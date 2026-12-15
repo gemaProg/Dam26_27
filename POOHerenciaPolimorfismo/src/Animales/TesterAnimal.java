@@ -6,6 +6,8 @@ public class TesterAnimal {
         System.out.println(animal.getFecha());
         System.out.println(animal);
         //-deberes Generar animales random
+        Gato gato = new Gato();
+        System.out.println(gato);
 
     }
 }

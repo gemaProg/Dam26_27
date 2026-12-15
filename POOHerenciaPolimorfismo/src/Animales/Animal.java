@@ -2,12 +2,13 @@ package Animales;
 
 import java.util.Random;
 
-public class Animal {
+public abstract class Animal {
     //atributos son las características
     private String tipo; //raza, especie
     private String nombre;
     private Fecha fechaNacimiento;
-    public static String []nombres = {"Manchas","Bigotitos", "Garfield", "Dora"};
+
+    public static final String []nombres = {"Manchas","Bigotitos", "Garfield", "Dora"};
 
     //constructores
     public Animal(){
@@ -18,6 +19,13 @@ public class Animal {
         nombre = nombres[random.nextInt(0,nombres.length)];
         fechaNacimiento = new Fecha();
     }
+
+    public Animal(String tipo, String nombre, Fecha fechaNacimiento) {
+        this.tipo = tipo;
+        this.nombre = nombre;
+        this.fechaNacimiento = fechaNacimiento;
+    }
+
     //getter
     public String getNombre(){
         return nombre;
@@ -30,9 +38,14 @@ public class Animal {
     }
     //setter-deberes
 
-    //toString
-    public String toString(){
-        //Hacer un StringBuilder - deberes
-        return tipo+ " "+ nombre + " "+ fechaNacimiento;
+    public abstract String hazRuido();
+
+    @Override
+    public String toString() {
+        return this.getClass().getSimpleName()+"{" +
+                "tipo= '" + tipo + '\'' +
+                ", nombre='" + nombre + '\'' +
+                ", fechaNacimiento=" + fechaNacimiento +
+                '}';
     }
 }
