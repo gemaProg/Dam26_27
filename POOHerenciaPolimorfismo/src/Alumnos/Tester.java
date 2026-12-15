@@ -16,7 +16,17 @@ public class Tester {
         Alumno [] lista = miClase.getDam1();
         System.out.println(Arrays.toString(lista));
         System.out.println(miClase);
-        miClase.agregarAlumno(personalizado);
+        if (!miClase.agregarAlumno(personalizado))
+            System.out.println("No hay hueco, no se ha podido agregar");
+        else
+            System.out.println("Alumno agregado con éxito");
+        miClase.listarAlumnos();
+        System.out.println(miClase.darBajaAlumno("234123412x"));
+        boolean respuesta = miClase.darBajaAlumno("234123412x");
+        if (respuesta)
+            System.out.println("Alumno eliminado con éxito");
+        else
+            System.out.println("No existe el alumno con dicho nif");
 
     }
 }
