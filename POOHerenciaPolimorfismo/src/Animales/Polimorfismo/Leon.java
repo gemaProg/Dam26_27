@@ -1,6 +1,6 @@
-package Animales;
+package Animales.Polimorfismo;
 
-public class Leon extends Animal{
+public class Leon extends Animal {
 
 
     @Override

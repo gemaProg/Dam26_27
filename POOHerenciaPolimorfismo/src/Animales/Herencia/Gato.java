@@ -1,17 +1,12 @@
-package Animales;
+package Animales.Herencia;
 
-public class Gato extends Animal{
+public class Gato extends Animal {
     private String arenero;
 
 
     public Gato() {
         super();
         arenero ="grande";
-    }
-
-    @Override
-    public String hazRuido() {
-        return "Miau";
     }
 
     public Gato(String tipo, String nombre, Fecha fechaNacimiento, String arenero) {

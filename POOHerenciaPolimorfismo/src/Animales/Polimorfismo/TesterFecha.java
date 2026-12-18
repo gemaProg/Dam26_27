@@ -1,4 +1,4 @@
-package Animales;
+package Animales.Polimorfismo;
 
 import java.util.Scanner;
 

@@ -1,4 +1,4 @@
-package Animales;
+package Animales.Herencia;
 
 import java.util.Random;
 
